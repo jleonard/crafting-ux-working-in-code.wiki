@@ -1,6 +1,4 @@
-# HTML 101
-
-## What is it?
+## What is HTML?
 HTML is a markup language used to describe the _structure_ of a web-based document. 
 
 ### What does 'marking up' mean?
@@ -18,7 +16,7 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 
 ---
 
-## Everything you need to know about Tags
+## Everything you need to know about HTML Tags
 
 ### 01 | Tags open and close around their content
 * `<p>` - opening tag.
@@ -45,7 +43,7 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 </ul>
 ```
 
-#### By nesting you can create more complex content structures
+#### Nesting is a way to create containers and organize your document into more complex content structures.
 
 Here's an example of a blog post contained in an `<article>` tag.
 ```html
