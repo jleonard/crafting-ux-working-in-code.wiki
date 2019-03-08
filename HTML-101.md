@@ -12,7 +12,10 @@ Here's an example of a header and a paragraph marked up with html tags.
 <p>This is the first paragraph. This is going to be a fantastic document everyone. Blah blah...</p>
 ```
 
-The headline is wrapped in an `<h1>` (header level one) tag and the paragraph is wrapped in a `<p>` tag. **When a browser or search engine reads this page, it can read the tags to get an understanding of what the document is about and how to present it to the user.**
+The headline is wrapped in an `<h1>` (header level one) tag and the paragraph is wrapped in a `<p>` tag. **When a browser or search engine reads the example above, it can use the tags to get an understanding of what the document is about and how to present it to the user.**
 
 If we didn't use the same set of html tags to structure documents we wouldn't have search or the ability to navigate from one site to the next in a browser.
+
+---
+
 
