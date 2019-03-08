@@ -30,12 +30,12 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 
 ### Tags can nest inside other tags.
 
-###### The `sup` tag stands for superscript
+#### The `sup` tag stands for superscript
 ```html
 <p>Hello world for the 2<sup>nd</sup> time.</p>
 ```
 
-###### Here's an unordered list `<ul>` with nested `<li>` list items.
+#### Here's an unordered list `<ul>` with nested `<li>` list items.
 
 ```html
 <ul>
@@ -43,5 +43,24 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
   <li>list item two</li>
   <li>list item three</li>
 </ul>
+```
+
+#### By nesting you can create more complex content structures
+
+Here's an example of a blog post contained in an `<article>` tag.
+```html
+<article>
+  <img src='../dist/assets/fpo/blog-preview.png' />
+  <div>
+    <h6>February 14, 2019</h6>
+    <h2>Importance of Regular Eye Exams</h2>
+    <ul>
+      <li>Medical News</li>
+      <li>Prevention</li>
+      <li>Education</li>
+    </ul>
+    <p>Lorem ipsum dolor...</p>
+  </div>
+</article>
 ```
 
