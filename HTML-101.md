@@ -30,9 +30,18 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 
 ### Tags can nest inside other tags.
 
+###### The `sup` tag stands for superscript
 ```html
 <p>Hello world for the 2<sup>nd</sup> time.</p>
 ```
-###### The `sup` tag stands for superscript
 
+###### Here's an unordered list `<ul>` with nested `<li>` list items.
+
+```html
+<ul>
+  <li>list item one</li>
+  <li>list item two</li>
+  <li>list item three</li>
+</ul>
+```
 
