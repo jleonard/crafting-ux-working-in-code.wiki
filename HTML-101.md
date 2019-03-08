@@ -28,4 +28,11 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 <p>Hello world</p>
 ```
 
+### Tags can nest inside other tags.
+
+```html
+<p>Hello world for the 2<sup>nd</sup> time.</p>
+```
+###### The `sup` tag stands for superscript
+
 
