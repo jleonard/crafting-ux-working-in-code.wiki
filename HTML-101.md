@@ -1,7 +1,7 @@
 # HTML 101
 
 ## What is it?
-HTML is a markup language used to describe the structure of a web-based document. 
+HTML is a markup language used to describe the _structure_ of a web-based document. 
 
 ### What does 'marking up' mean?
 
@@ -17,5 +17,15 @@ The headline is wrapped in an `<h1>` (header level one) tag and the paragraph is
 If we didn't use the same set of html tags to structure documents we wouldn't have search or the ability to navigate from one site to the next in a browser.
 
 ---
+
+## Everything you need to know about Tags
+
+### Tags open and close around their content
+* `<p>` - opening tag.
+* `</p>` - closing tag.
+
+```html
+<p>Hello world</p>
+```
 
 
