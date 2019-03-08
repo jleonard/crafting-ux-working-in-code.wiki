@@ -20,7 +20,7 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 
 ## Everything you need to know about Tags
 
-### Tags open and close around their content
+### 01 | Tags open and close around their content
 * `<p>` - opening tag.
 * `</p>` - closing tag.
 
@@ -28,7 +28,7 @@ If we didn't use the same set of html tags to structure documents we wouldn't ha
 <p>Hello world</p>
 ```
 
-### Tags can nest inside other tags.
+### 02 | Tags can nest inside other tags.
 
 #### The `sup` tag stands for superscript
 ```html
@@ -63,4 +63,3 @@ Here's an example of a blog post contained in an `<article>` tag.
   </div>
 </article>
 ```
-
