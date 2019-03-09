@@ -21,4 +21,5 @@ p{
 
 #### Resources
 
-[Combining Typefaces](https://blog.typekit.com/2016/04/29/combining-typefaces-free-guide-to-great-typography/) - a free ebook by Tim Brown
+[Combining Typefaces](https://blog.typekit.com/2016/04/29/combining-typefaces-free-guide-to-great-typography/) - a free ebook by Tim Brown . 
+[The Elements of Typographic Style Applied to the Web](http://webtypography.net/intro/) by Robert Bringhurst
