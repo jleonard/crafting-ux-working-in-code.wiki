@@ -19,3 +19,6 @@ p{
 
 ---
 
+#### Resources
+
+[Combining Typefaces](https://blog.typekit.com/2016/04/29/combining-typefaces-free-guide-to-great-typography/) - a free ebook by Tim Brown
