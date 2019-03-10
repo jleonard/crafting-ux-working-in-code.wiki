@@ -12,5 +12,9 @@
 ### Example - Using mark, strong and em
 
 ```html
-<p>This is my paragraph. <strong>I can make text appear bold.</strong> <mark>I can highlight text.</mark> And I can also <em>emphasize</em> text.
+<p>This is my paragraph. 
+ <strong>I can make text appear bold.</strong> 
+ <mark>I can highlight text.</mark> 
+ And I can also <em>emphasize</em> text.
+</p>
 ```
