@@ -18,3 +18,35 @@
  And I can also <em>emphasize</em> text.
 </p>
 ```
+
+## Lists
+
+### Unordered Lists
+
+Appear as bulleted lists
+
+`ul` - unordered list tag
+
+`li` - list item tag
+
+```html
+<ul>
+  <li>List Item One</li>
+  <li>List Item Two</li>
+  <li>List Item Three</li>
+</ul>
+```
+
+### Ordered Lists
+
+Appear as numbered lists
+
+`ol` - ordered list tag
+
+```html
+<ol>
+  <li>List Item One</li>
+  <li>List Item Two</li>
+  <li>List Item Three</li>
+</ol>
+```
