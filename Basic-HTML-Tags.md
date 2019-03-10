@@ -2,8 +2,8 @@
 
 | tag               | description                                         | docs                                                                       |
 |-------------------|-----------------------------------------------------|----------------------------------------------------------------------------|
-| <p>          | used to wrap paragraphs                             | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p                |
-| <h1        | heading level 1 - the top level heading in the doc  | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements |
+| `<p>`         | used to wrap paragraphs                             | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p                |
+| <h1>        | heading level 1 - the top level heading in the doc  | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements |
 | <h2> <h6>         | heading levels 2 - 6                                | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements |
 | <mark>     | wraps text that should appear marked or highlighted | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark             |
 | <strong> | wraps text that should appear bold                  | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong           |
