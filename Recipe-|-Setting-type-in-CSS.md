@@ -17,6 +17,7 @@ p{
 | `font-size`   | size of the type                                                              | https://developer.mozilla.org/en-US/docs/Web/CSS/font-size   |
 | `line-height` | the size of each line of text. The number is relative to the font-size value. | https://developer.mozilla.org/en-US/docs/Web/CSS/line-height |
 | `font-weight` | the weight (thickness) of the font | https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight |
+| `text-align` | options include left, right, center | https://developer.mozilla.org/en-US/docs/Web/CSS/text-align |
 | `letter-spacing` | the space between the letters | https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing |
 | `font-style` | options are normal, italic or oblique | https://developer.mozilla.org/en-US/docs/Web/CSS/font-style |
 | `text-decoration` | options include underline and line-through | https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration |
