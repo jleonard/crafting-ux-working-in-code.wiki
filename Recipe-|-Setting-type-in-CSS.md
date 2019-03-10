@@ -12,10 +12,14 @@ p{
 
 | property    | description                                                                   | docs                                                         |
 |-------------|-------------------------------------------------------------------------------|--------------------------------------------------------------|
-| color       | the color of an element's text                                                | https://developer.mozilla.org/en-US/docs/Web/CSS/color       |
-| font-family | one or more font family names to apply to the element                         | https://developer.mozilla.org/en-US/docs/Web/CSS/font-family |
-| font-size   | size of the type                                                              | https://developer.mozilla.org/en-US/docs/Web/CSS/font-size   |
-| line-height | the size of each line of text. The number is relative to the font-size value. | https://developer.mozilla.org/en-US/docs/Web/CSS/line-height |
+| `color`       | the color of an element's text                                                | https://developer.mozilla.org/en-US/docs/Web/CSS/color       |
+| `font-family` | one or more font family names to apply to the element                         | https://developer.mozilla.org/en-US/docs/Web/CSS/font-family |
+| `font-size`   | size of the type                                                              | https://developer.mozilla.org/en-US/docs/Web/CSS/font-size   |
+| `line-height` | the size of each line of text. The number is relative to the font-size value. | https://developer.mozilla.org/en-US/docs/Web/CSS/line-height |
+| `font-weight` | the weight (thickness) of the font | https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight |
+| `letter-spacing` | the space between the letters | https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing |
+| `font-style` | options are normal, italic or oblique | https://developer.mozilla.org/en-US/docs/Web/CSS/font-style |
+| `text-decoration` | options include underline and line-through | https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration |
 
 ---
 
