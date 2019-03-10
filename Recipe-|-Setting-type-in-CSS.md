@@ -20,6 +20,11 @@ p{
 | `letter-spacing` | the space between the letters | https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing |
 | `font-style` | options are normal, italic or oblique | https://developer.mozilla.org/en-US/docs/Web/CSS/font-style |
 | `text-decoration` | options include underline and line-through | https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration |
+| `margin-top` | margin (space) above the element | https://developer.mozilla.org/en-US/docs/Web/CSS/margin-top |
+| `margin-bottom` | margin (space) below the element | https://developer.mozilla.org/en-US/docs/Web/CSS/margin-bottom |
+| `margin-left` | margin (space) to the left of the element | https://developer.mozilla.org/en-US/docs/Web/CSS/margin-left |
+| `margin-right` | margin (space) to the right of the element | https://developer.mozilla.org/en-US/docs/Web/CSS/margin-right |
+
 
 ---
 
