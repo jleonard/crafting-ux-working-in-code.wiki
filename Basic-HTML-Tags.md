@@ -9,7 +9,7 @@
 | `<strong>` | wraps text that should appear bold                  | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong           |
 | `<em>`         | wraps text that should appear emphasized            | https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em               |
 
-### Example - Using <mark>, <strong> and <em>
+### Example - Using mark, strong and em
 
 ```html
 <p>This is my paragraph. <strong>I can make text appear bold.</strong> <mark>I can highlight text.</mark> And I can also <em>emphasize</em> text.
